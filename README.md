@@ -11,10 +11,10 @@ I am a learner of the **ALX Software Engineering Program**, currently focused on
 
 
 ## 🛠️ Tech Stack & Tools
-- **Languages:** Python, JavaScript, Java, C
-- **Web Dev:** React, Next.js, Node.js
-- **Database:** PostgreSQL, MySQL
-- **Tools & Platforms:** Git, Docker, Linux, VS Code
+- **Languages:** Python
+- **Web Dev:** Django
+- **Database:** PostgreSQL
+- **Tools & Platforms:** Git, Docker
 
 
 ## 🏆 Featured Projects
