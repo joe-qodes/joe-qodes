@@ -28,12 +28,6 @@ I am a learner of the **ALX Software Engineering Program**, currently focused on
 - Exploring contributions to beginner-friendly issues on GitHub.
 
 
-## 📊 GitHub Stats
-
-![Jonathan's GitHub stats](https://github-readme-stats.vercel.app/api?username=joe-qodes&show_icons=true&theme=radical)  
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=joe-qodes&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joe-qodes&layout=compact&theme=radical)
-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jonathanquao)  
