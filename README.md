@@ -1,6 +1,6 @@
 # Hi, I'm Jonathan Quao  
 
- **Aspiring Software Engineer | ALX SE Learner | Passionate about building impactful tech solutions**
+ **A Computer Engineering Student | Passionate about building impactful tech solutions**
 
 ## About Me
 I am a Computer Engineering student at the **University of Ghana**, currently focused on strengthening my foundations in Software and Hardware Engineering. 
