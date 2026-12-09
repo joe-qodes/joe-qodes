@@ -12,20 +12,10 @@ Why Software and Hardware Engineering? I believe technology is the backbone of i
 
 ## Tech Stack & Tools
 - **Languages:** Python
-- **Web Dev:** Django
+- **Web Dev:** Django, FastAPI
 - **Database:** PostgreSQL
 - **Tools & Platforms:** Git, Docker
 
-
-## Featured Projects
-
-###  [Student Management System](https://github.com/joe-qodes/student-management-system)
-> A Spring Boot + PostgreSQL application for managing students and lecturers. Includes authentication, role-based access, and clean architecture.
-
-
-##  Open Source Contributions
-- Participating in ALX community repos.
-- Exploring contributions to beginner-friendly issues on GitHub.
 
 
 ## Let's Connect
